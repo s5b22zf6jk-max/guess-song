@@ -1,0 +1,14 @@
+[
+  {
+    "answer": "测试歌曲1",
+    "part1": "audio/01_part1.mp3",
+    "part2": "audio/01_part2.mp3",
+    "meme": ""
+  },
+  {
+    "answer": "测试歌曲2",
+    "part1": "audio/02_part1.mp3",
+    "part2": "audio/02_part2.mp3",
+    "meme": ""
+  }
+]
